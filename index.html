@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="취향으로 발견하고 기록으로 이어지는 웹툰 큐레이션 서비스, 웹툰피디아"
+    />
+    <title>웹툰피디아 | 취향으로 만나는 나의 웹툰</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">본문 바로가기</a>
+
+    <header class="site-header" id="top">
+      <div class="global-nav">
+        <a class="brand" href="#top" aria-label="웹툰피디아 홈">
+          <span class="brand-mark" aria-hidden="true">W</span>
+          <span>webtoonpedia</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="주요 메뉴">
+          <a href="#about">소개</a>
+          <a href="#features">기능</a>
+          <a class="active" href="#preview">미리보기</a>
+          <a href="#recommend">콘텐츠</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="text-button language-button" type="button" aria-label="영문 페이지로 전환">KO</button>
+          <button class="icon-button theme-button" type="button" aria-label="다크 모드로 전환">
+            <span class="theme-icon" aria-hidden="true">◐</span>
+          </button>
+          <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span><span></span><span></span>
+            <span class="sr-only">메뉴 열기</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <a href="#about">소개</a>
+        <a href="#features">기능</a>
+        <a href="#preview">미리보기</a>
+        <a href="#recommend">콘텐츠</a>
+      </div>
+
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="about" aria-labelledby="hero-title">
+        <p class="eyebrow">웹툰 큐레이션</p>
+        <h1 id="hero-title">취향으로 발견하고.<br />기록으로 이어지는. <strong>웹툰피디아</strong></h1>
+        <div class="store-buttons" aria-label="앱 다운로드">
+          <button class="store-button" type="button" data-store="Google Play">
+            <span class="store-icon google-play-icon" aria-hidden="true"></span>
+            <span><small>GET IT ON</small><strong>구글플레이</strong></span>
+          </button>
+          <button class="store-button" type="button" data-store="App Store">
+            <span class="store-icon app-store-icon" aria-hidden="true">●</span>
+            <span><small>Download on the</small><strong>앱스토어</strong></span>
+          </button>
+        </div>
+
+        <div class="hero-visual" aria-label="다양한 웹툰을 발견하고 평가하는 웹툰피디아 서비스 화면">
+          <div class="shape" aria-hidden="true"></div>
+
+          <article class="floating-cover cover-one" aria-hidden="true">
+            <span>판타지</span>
+            <strong>별빛<br />수집가</strong>
+            <i>01</i>
+          </article>
+          <article class="floating-cover cover-two" aria-hidden="true">
+            <span>드라마</span>
+            <strong>완벽한<br />균열</strong>
+            <i>03</i>
+          </article>
+          <article class="floating-cover cover-three" aria-hidden="true">
+            <span>로맨스</span>
+            <strong>우리의<br />온도</strong>
+            <i>02</i>
+          </article>
+
+          <div class="hero-phone" aria-hidden="true">
+            <div class="phone-notch"></div>
+            <div class="phone-topbar"><b>09:41</b><span>● ●</span></div>
+            <div class="phone-content">
+              <p>오늘의 발견</p>
+              <h2>지금 당신에게<br />딱 맞는 이야기</h2>
+              <div class="phone-cover">
+                <span>NEW</span>
+                <strong>달의<br />뒷면에서</strong>
+                <small>서윤 · 연재중</small>
+              </div>
+              <div class="rating-row"><span>예상 별점</span><b>★ 4.6</b></div>
+            </div>
+          </div>
+
+          <div class="rating-bubble bubble-one" aria-hidden="true"><span>나의 별점</span><strong>★ 4.5</strong></div>
+          <div class="rating-bubble bubble-two" aria-hidden="true"><span>취향 적중</span><strong>96%</strong></div>
+        </div>
+      </section>
+
+      <section class="intro-copy reveal" id="service">
+        <div class="service-symbol" aria-hidden="true">W</div>
+        <p>
+          보고 싶은 웹툰은 더 쉽게 발견하고,<br />좋아한 이야기는 오래도록 기억하도록.<br />웹툰피디아가 당신의 다음 회차를 연결합니다.
+        </p>
+      </section>
+
+      <section class="features" id="features" aria-label="웹툰피디아 주요 기능">
+        <article class="feature-section feature-yellow reveal">
+          <div class="feature-copy">
+            <span class="feature-number">01</span>
+            <h2>내 취향을 알아가는<br />정교한 웹툰 추천</h2>
+            <p>별점과 감상 기록이 쌓일수록 취향은 선명해져요. 장르뿐 아니라 작화, 서사, 분위기까지 분석해 오늘의 작품을 추천합니다.</p>
+          </div>
+          <div class="feature-stage recommendation-stage">
+            <div class="mini-phone" aria-hidden="true">
+              <div class="mini-screen">
+                <div class="mini-header"><b>For You</b><span>•••</span></div>
+                <p>민지님이 좋아할 만한 작품</p>
+                <div class="recommend-grid">
+                  <div class="comic-card card-a"><small>판타지</small><b>별빛<br />수집가</b></div>
+                  <div class="comic-card card-b"><small>로맨스</small><b>우리의<br />온도</b></div>
+                  <div class="comic-card card-c"><small>드라마</small><b>달의<br />뒷면에서</b></div>
+                  <div class="comic-card card-d"><small>드라마</small><b>완벽한<br />균열</b></div>
+                </div>
+              </div>
+            </div>
+            <div class="taste-chip chip-a" aria-hidden="true">#성장물</div>
+            <div class="taste-chip chip-b" aria-hidden="true">#따뜻한 작화</div>
+            <div class="taste-chip chip-c" aria-hidden="true">#몰입감 100%</div>
+          </div>
+        </article>
+
+        <article class="feature-section feature-pink reverse reveal">
+          <div class="feature-copy">
+            <span class="feature-number">02</span>
+            <h2>별점부터 한 줄 감상까지<br />나만의 웹툰 서재</h2>
+            <p>읽은 회차와 기다리는 작품, 마음에 남은 대사를 한곳에 모아보세요. 감상한 시간이 나만의 취향 아카이브가 됩니다.</p>
+          </div>
+          <div class="feature-stage library-stage">
+            <div class="library-panel" aria-hidden="true">
+              <div class="profile-line"><div>WP</div><span><b>나의 서재</b><small>42개 작품 · 318화</small></span></div>
+              <div class="stats"><span><b>4.2</b>평균 별점</span><span><b>128h</b>감상 시간</span><span><b>7</b>완주 작품</span></div>
+              <p>최근 기록</p>
+              <div class="shelf-row"><i class="shelf-cover shelf-1"></i><span><b>달의 뒷면에서</b><small>“잔잔하게 오래 남는 장면.”</small></span><strong>★ 4.5</strong></div>
+              <div class="shelf-row"><i class="shelf-cover shelf-2"></i><span><b>우리의 온도</b><small>12화까지 읽었어요</small></span><strong>★ 4.0</strong></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-section feature-blue reveal">
+          <div class="feature-copy">
+            <span class="feature-number">03</span>
+            <h2>스포일러 걱정 없이<br />나누는 작품 이야기</h2>
+            <p>회차별 감상 공간에서 같은 장면을 본 사람들과만 이야기해요. 공감 스티커와 스포일러 필터로 더 편안하게 대화할 수 있어요.</p>
+          </div>
+          <div class="feature-stage community-stage">
+            <div class="comment-card comment-one" aria-hidden="true"><span class="avatar avatar-a">J</span><div><b>15화 · 별점 5.0</b><p>마지막 컷 연출, 정말 오래 기억날 것 같아요.</p><small>♡ 248 · 답글 18</small></div></div>
+            <div class="comment-card comment-two" aria-hidden="true"><span class="avatar avatar-b">S</span><div><b>15화 · 별점 4.5</b><p>처음부터 다시 보면 복선이 다르게 보여요!</p><small>♡ 112 · 답글 7</small></div></div>
+            <div class="spoiler-chip" aria-hidden="true">✓ 스포일러 자동 가림</div>
+          </div>
+        </article>
+
+        <article class="feature-section feature-green reverse reveal">
+          <div class="feature-copy">
+            <span class="feature-number">04</span>
+            <h2>플랫폼을 넘나드는<br />새 회차 알림</h2>
+            <p>여러 플랫폼에 흩어진 관심 작품을 한 번에 관리하세요. 업로드 요일과 휴재 소식, 완결 여부까지 놓치지 않게 알려드려요.</p>
+          </div>
+          <div class="feature-stage calendar-stage">
+            <div class="calendar-panel" aria-hidden="true">
+              <div class="calendar-title"><span><b>이번 주 업데이트</b><small>8월 3일 – 8월 9일</small></span><i>12</i></div>
+              <div class="day-row"><b>월</b><div class="tiny-cover tc-1"></div><span><strong>우리의 온도</strong><small>새로운 32화</small></span><em>UP</em></div>
+              <div class="day-row"><b>수</b><div class="tiny-cover tc-2"></div><span><strong>완벽한 균열</strong><small>새로운 18화</small></span><em>UP</em></div>
+              <div class="day-row"><b>금</b><div class="tiny-cover tc-3"></div><span><strong>별빛 수집가</strong><small>시즌 2 시작</small></span><em>NEW</em></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-section feature-violet reveal">
+          <div class="feature-copy">
+            <span class="feature-number">05</span>
+            <h2>좋아하는 마음이 보이는<br />나만의 취향 프로필</h2>
+            <p>내 인생 웹툰과 선호 키워드, 감상 배지를 프로필에 담아보세요. 친구의 취향을 발견하고 새로운 작품으로 이어질 수 있어요.</p>
+          </div>
+          <div class="feature-stage profile-stage">
+            <div class="profile-card" aria-hidden="true">
+              <div class="profile-photo">W</div>
+              <h3>storylover</h3><p>느린 서사와 단단한 주인공을 좋아해요.</p>
+              <div class="profile-tags"><span>#성장</span><span>#드라마</span><span>#완결작</span></div>
+              <div class="best-comics"><i class="best-1"></i><i class="best-2"></i><i class="best-3"></i></div>
+            </div>
+            <div class="badge badge-one" aria-hidden="true">완주왕<br /><b>12</b></div>
+            <div class="badge badge-two" aria-hidden="true">발견가<br /><b>Top 5%</b></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="preview-search reveal" id="preview" aria-labelledby="preview-title">
+        <div class="preview-heading">
+          <p>WEBTOONPEDIA PREVIEW</p>
+          <h2 id="preview-title">어떤 이야기를<br />찾고 있나요?</h2>
+          <span>작품명, 작가 또는 지금 끌리는 키워드를 검색해 보세요.</span>
+        </div>
+        <div class="preview-search-panel">
+          <div class="preview-search-logo" aria-hidden="true">W</div>
+          <form class="preview-search-form" role="search">
+            <label class="sr-only" for="preview-search-input">웹툰 검색어</label>
+            <input id="preview-search-input" type="search" placeholder="작품, 작가, 키워드 검색" autocomplete="off" />
+            <button type="submit">검색</button>
+          </form>
+          <div class="preview-popular-search" aria-label="인기 검색어">
+            <span>인기 검색어</span>
+            <button type="button" data-search-keyword="성장물">#성장물</button>
+            <button type="button" data-search-keyword="완결작">#완결작</button>
+            <button type="button" data-search-keyword="로맨스판타지">#로맨스판타지</button>
+            <button type="button" data-search-keyword="액션">#액션</button>
+          </div>
+          <div class="preview-suggestions" aria-hidden="true">
+            <div><i class="suggestion-cover suggestion-a"></i><span><b>별빛 수집가</b><small>판타지 · 예상 별점 4.7</small></span><em>96%</em></div>
+            <div><i class="suggestion-cover suggestion-b"></i><span><b>우리의 온도</b><small>로맨스 · 예상 별점 4.5</small></span><em>93%</em></div>
+            <div><i class="suggestion-cover suggestion-c"></i><span><b>완벽한 균열</b><small>드라마 · 예상 별점 4.3</small></span><em>89%</em></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-summary reveal" aria-labelledby="summary-title">
+        <div class="summary-brand">
+          <div class="service-symbol large" aria-hidden="true">W</div>
+          <h2 id="summary-title">취향으로 발견하고.<br />기록으로 이어지는. 웹툰피디아</h2>
+          <div class="store-buttons summary-store-buttons" aria-label="앱 다운로드">
+            <button class="store-button" type="button" data-store="Google Play">
+              <span class="store-icon google-play-icon" aria-hidden="true"></span>
+              <span><small>GET IT ON</small><strong>구글플레이</strong></span>
+            </button>
+            <button class="store-button" type="button" data-store="App Store">
+              <span class="store-icon app-store-icon" aria-hidden="true">●</span>
+              <span><small>Download on the</small><strong>앱스토어</strong></span>
+            </button>
+          </div>
+        </div>
+
+      </section>
+
+      <section class="recommended" id="recommend" aria-labelledby="recommend-title">
+        <div class="section-heading"><h2 id="recommend-title">추천 콘텐츠</h2><p>웹툰을 더 깊고 넓게 즐기는 이야기</p></div>
+        <div class="content-grid">
+          <article class="content-card">
+            <a href="#recommend" class="content-thumb thumb-yellow" aria-label="취향 리포트 자세히 보기"><span>취향 리포트</span><strong>당신이<br />몰랐던<br />취향의 발견</strong><i>↗</i></a>
+            <div class="content-meta"><span>인사이트 · 2026.08.01</span><h3><a href="#recommend">별점 100개가 알려준 나의 진짜 취향</a></h3><p>#취향분석 #웹툰추천 #데이터</p></div>
+          </article>
+          <article class="content-card">
+            <a href="#recommend" class="content-thumb thumb-blue" aria-label="에디터 추천 자세히 보기"><span>에디터 추천</span><strong>여름밤에<br />읽기 좋은<br />완결 웹툰 7</strong><i>↗</i></a>
+            <div class="content-meta"><span>큐레이션 · 2026.07.28</span><h3><a href="#recommend">이번 주말, 정주행하기 좋은 이야기</a></h3><p>#완결웹툰 #정주행 #주말추천</p></div>
+          </article>
+          <article class="content-card">
+            <a href="#recommend" class="content-thumb thumb-pink" aria-label="서비스 소식 자세히 보기"><span>서비스 소식</span><strong>웹툰피디아<br />회차별 감상<br />업데이트</strong><i>↗</i></a>
+            <div class="content-meta"><span>업데이트 · 2026.07.15</span><h3><a href="#recommend">스포일러 없이 더 즐겁게 이야기해요</a></h3><p>#업데이트 #감상기록 #커뮤니티</p></div>
+          </article>
+        </div>
+        <button class="more-button" type="button">추천 콘텐츠 더 보기 <span>＋</span></button>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="footer-top">
+        <div class="footer-highlight"><span>오늘의 웹툰피디아</span><a href="#recommend">나와 취향이 비슷한 독자들의 인생 웹툰 보기 <b>↗</b></a></div>
+        <div class="footer-columns">
+          <div><strong>서비스</strong><a href="#features">웹툰 탐색</a><a href="#features">취향 리포트</a><a href="#features">나의 서재</a><a href="#features">업데이트 캘린더</a></div>
+          <div><strong>웹툰피디아</strong><a href="#about">서비스 소개</a><a href="#footer">팀 소개</a><a href="#footer">채용</a><a href="#recommend">매거진</a></div>
+          <div><strong>지원</strong><a href="#footer">공지사항</a><a href="#footer">자주 묻는 질문</a><a href="#footer">문의하기</a><a href="#footer">작품 정보 제보</a></div>
+          <div><strong>함께하기</strong><a href="#footer">Instagram ↗</a><a href="#footer">X ↗</a><a href="#footer">YouTube ↗</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="legal-links"><a href="#footer">이용약관</a><a href="#footer"><b>개인정보처리방침</b></a><a href="#footer">운영정책</a><a href="#footer">청소년보호정책</a></div>
+        <p>© Webtoonpedia. All rights reserved.</p>
+        <button class="family-button" type="button">관련 서비스 <span>＋</span></button>
+      </div>
+    </footer>
+
+    <button class="to-top" type="button" aria-label="맨 위로 이동">↑</button>
+
+    <div class="download-modal" role="dialog" aria-modal="true" aria-labelledby="download-modal-title" aria-hidden="true">
+      <div class="download-modal-panel">
+        <button class="download-modal-close" type="button" aria-label="다운로드 신청 닫기">×</button>
+        <div class="download-modal-logo" aria-hidden="true">W</div>
+        <p class="download-modal-kicker">WEBTOONPEDIA EARLY ACCESS</p>
+        <h2 id="download-modal-title">서비스 준비 중입니다.</h2>
+        <p class="download-modal-description">이메일을 남겨주시면 데모 버전을 보내드리겠습니다.</p>
+        <form class="download-form">
+          <label for="demo-email">이메일 주소</label>
+          <div class="email-field">
+            <input id="demo-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required />
+            <button type="submit">데모 신청</button>
+          </div>
+          <p class="selected-store" aria-live="polite">구글플레이 데모를 신청합니다.</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" role="status" aria-live="polite">링크가 복사되었습니다.</div>
+  </body>
+</html>
